@@ -1,0 +1,5 @@
+# Cloudflare Pages / Wrangler 本地直接发布时使用
+# Dashboard 绑定 Git 时也可在构建配置中指向 dist
+name = "zhishentong-demo"
+compatibility_date = "2026-07-15"
+pages_build_output_dir = "dist"

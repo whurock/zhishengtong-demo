@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #d9e6ff;
+  --color-brand-200: #bcd4ff;
+  --color-brand-300: #8eb8ff;
+  --color-brand-400: #5990ff;
+  --color-brand-500: #3366ff;
+  --color-brand-600: #1a4bff;
+  --color-brand-700: #1239eb;
+  --color-brand-800: #1530be;
+  --color-brand-900: #172e95;
+  --color-surface: #f5f7fb;
+  --color-sidebar: #0f1729;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-surface);
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.35s ease-out forwards;
+}
+
+@keyframes pulse-ring {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-ring 2s ease-in-out infinite;
+}
+
+.highlight-risk-high {
+  background: linear-gradient(transparent 60%, #fecaca 60%);
+  border-bottom: 2px solid #ef4444;
+  cursor: pointer;
+}
+
+.highlight-risk-medium {
+  background: linear-gradient(transparent 60%, #fde68a 60%);
+  border-bottom: 2px solid #f59e0b;
+  cursor: pointer;
+}
+
+.highlight-risk-low {
+  background: linear-gradient(transparent 60%, #bbf7d0 60%);
+  border-bottom: 2px solid #22c55e;
+  cursor: pointer;
+}
+
+.highlight-active {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
